@@ -1,13 +1,12 @@
-Welcome to the BattleShipFInale wiki!
-
-#List of functional issues currently known
+_List of functional issues currently known_
 1.	Button sprites for ship placement not correctly positioned
 2.	Ships disappear if place on the wrong location in board setting phase
 3.	Sometimes end of game screen is not displayed
 4.	Ran into an error where the AI was missing the smallest 1-tile ship
 
-#List of Code Files and Summary 
-##Source Files:
+__List of Code Files and Summary__
+
+_Source Files:_
 1.	DeploymentController controls the player’s actions during the deployment phase. E.G. Setting Ships on the board
 
 2.	DiscoveryController Handles the battle phase
@@ -37,8 +36,9 @@ vi.	Checks for end of game
 
 10.	UtilityController includes several utility methods for drawing and interacting with the Mouse.
 e.g. Location, click input, etc.
- 
-##Model Files:
+
+_Model Files:_
+
 1.	AIHardPlayer type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 
 2.	AIMediumPlayer type of AIPlayer where it will try and destroy a ship if it has found a ship
